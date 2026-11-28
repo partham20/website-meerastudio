@@ -17,6 +17,8 @@
     { "pattern": "meerastudio.com", "custom_domain": true },
     { "pattern": "www.meerastudio.com", "custom_domain": true }
   ],
+  // Required by `wrangler preview`, which Workers Builds runs for PR preview builds.
+  "previews": {},
   // Cloudflare Workers tracing. head_sampling_rate 1 = trace 100% of requests.
   "observability": {
     "traces": {
