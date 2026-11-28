@@ -73,15 +73,6 @@ export default function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute -bottom-48 -left-32 h-[480px] w-[480px] rounded-full bg-maroon-600/30 blur-[120px]"
       />
-      {/* Contact-sheet guide lines */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden lg:block">
-        <div className="container-page grid h-full grid-cols-12">
-          <div className="col-start-1 border-l border-ivory/[0.05]" />
-          <div className="col-start-7 border-l border-ivory/[0.05]" />
-          <div className="col-start-12 border-r border-ivory/[0.05]" />
-        </div>
-      </div>
-
       <div className="container-page relative z-10 grid flex-1 items-center gap-14 pb-16 pt-32 lg:grid-cols-12 lg:gap-8 lg:pb-20 lg:pt-36">
         {/* Copy */}
         <div className="lg:col-span-7">
