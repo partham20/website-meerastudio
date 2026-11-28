@@ -2,6 +2,10 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "website-meerastudio",
   "compatibility_date": "2026-11-01",
+  // Build the site before every deploy / preview upload (Workers Builds and local).
+  "build": {
+    "command": "npm run build"
+  },
   // Serve the Vite build output as static assets.
   "assets": {
     "directory": "./dist",
