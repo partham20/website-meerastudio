@@ -5,7 +5,7 @@ export const STUDIO = {
   phoneDisplay: '+91 98426 97382',
   phoneHref: 'tel:+919842697382',
   whatsappNumber: '919842697382', // country code + number, no + or spaces
-  email: 'hello@meerastudio.co.in',
+  email: 'hello@meerastudio.com',
   mapsQuery: 'BCL Complex, Bus Stand, Bargur, Krishnagiri, Tamil Nadu 635104',
 };
 
