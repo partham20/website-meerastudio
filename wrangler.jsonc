@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "meerastudio",
+  "name": "website-meerastudio",
   "compatibility_date": "2026-11-01",
   // Serve the Vite build output as static assets.
   "assets": {
