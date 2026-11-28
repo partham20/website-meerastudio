@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "meerastudio",
+  "compatibility_date": "2026-11-01",
+  // Serve the Vite build output as static assets.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+  // Cloudflare Workers tracing. head_sampling_rate 1 = trace 100% of requests.
+  "observability": {
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    }
+  }
+}
