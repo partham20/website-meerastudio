@@ -5,7 +5,7 @@ export default function About() {
   const stats = [
     { icon: Camera, value: '500+', label: 'Sessions Completed' },
     { icon: Users, value: '300+', label: 'Happy Clients' },
-    { icon: Award, value: '5+', label: 'Years Experience' },
+    { icon: Award, value: '34', label: 'Years Experience' },
     { icon: Heart, value: '100%', label: 'Client Satisfaction' }
   ];
 
@@ -32,7 +32,7 @@ export default function About() {
               Crafting Visual Stories That Last Forever
             </h2>
             <p className="text-gray-600 text-lg mb-6 leading-relaxed">
-              With over 5 years of experience in professional photography, I specialize in capturing the authentic emotions and intimate moments that make your story unique. My approach combines technical expertise with artistic vision to create timeless images.
+              With 34 years of experience in professional photography, I specialize in capturing the authentic emotions and intimate moments that make your story unique. My approach combines technical expertise with artistic vision to create timeless images.
             </p>
             <p className="text-gray-600 text-lg mb-8 leading-relaxed">
               From intimate portraits to grand celebrations, I believe every moment deserves to be preserved with care, creativity, and attention to detail. Let me help you create lasting memories that you'll treasure for generations.

@@ -28,7 +28,7 @@ export default function About() {
   const stats = [
     { icon: Camera, value: '6000+', label: t.about.stats.sessions },
     { icon: Users, value: '1000+', label: t.about.stats.clients },
-    { icon: Award, value: '30+', label: t.about.stats.experience },
+    { icon: Award, value: '34', label: t.about.stats.experience },
     { icon: Heart, value: '99%', label: t.about.stats.satisfaction },
   ];
 
@@ -59,7 +59,7 @@ export default function About() {
 
             <div className="absolute -right-4 top-10 rounded-2xl bg-ink px-6 py-5 text-ivory shadow-lift md:-right-10">
               <p className="font-display text-5xl font-medium leading-none">
-                30<span className="text-gold-400">+</span>
+                34
               </p>
               <p className="mt-2 max-w-[8rem] text-[11px] font-semibold uppercase leading-snug tracking-[0.16em] text-ivory/60">
                 {t.about.yearsBadge}

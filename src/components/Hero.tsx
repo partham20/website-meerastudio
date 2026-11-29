@@ -36,7 +36,7 @@ function RotatingBadge({ text }: { text: string }) {
         </text>
       </svg>
       <span className="font-display text-3xl font-medium italic text-ivory">
-        30<span className="text-gold-400">+</span>
+        34
       </span>
     </div>
   );
@@ -54,7 +54,7 @@ export default function Hero() {
   }, [reducedMotion]);
 
   const trust = [
-    { value: '30+', label: t.about.stats.experience },
+    { value: '34', label: t.about.stats.experience },
     { value: '6000+', label: t.about.stats.sessions },
     { value: '1000+', label: t.about.stats.clients },
   ];
@@ -109,7 +109,7 @@ export default function Hero() {
                 <dt className="sr-only">{item.label}</dt>
                 <dd className="font-display text-3xl font-medium text-ivory md:text-4xl">
                   {item.value.replace('+', '')}
-                  <span className="text-gold-400">+</span>
+                  {item.value.endsWith('+') && <span className="text-gold-400">+</span>}
                 </dd>
                 <dd className="mt-1 text-[11px] uppercase leading-snug tracking-[0.14em] text-ivory/50">
                   {item.label}
