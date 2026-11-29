@@ -194,7 +194,7 @@ const en: Translation = {
     eyebrow: 'About the Studio',
     title: 'Crafting Visual Stories That Last Forever',
     para1:
-      'With over 30 years of experience in professional photography and videography, I specialize in capturing the authentic emotions and intimate moments that make your story unique. My approach combines technical expertise with artistic vision to create timeless images and cinematic films.',
+      'With 34 years of experience in professional photography and videography, I specialize in capturing the authentic emotions and intimate moments that make your story unique. My approach combines technical expertise with artistic vision to create timeless images and cinematic films.',
     para2:
       "From intimate portraits to grand celebrations, from full wedding films to short social reels, every moment deserves to be preserved with care, creativity, and attention to detail. Let me help you create lasting memories that you'll treasure for generations.",
     leadPhotographer: 'Lead Photographer',
@@ -507,7 +507,7 @@ const ta: Translation = {
     eyebrow: 'ஸ்டுடியோ பற்றி',
     title: 'என்றென்றும் நிலைக்கும் காட்சிக் கதைகளை உருவாக்குகிறோம்',
     para1:
-      '30 ஆண்டுகளுக்கும் மேலான தொழில்முறை புகைப்படம் மற்றும் ஒளிப்பதிவு அனுபவத்துடன், உங்கள் கதையை தனித்துவமாக்கும் உண்மையான உணர்வுகளையும் நெருக்கமான தருணங்களையும் பதிவு செய்வதில் நிபுணத்துவம் பெற்றுள்ளேன். தொழில்நுட்பத் திறமையையும் கலை நோக்கையும் இணைத்து காலத்தை வென்ற படங்களையும் சினிமா போன்ற காட்சிகளையும் உருவாக்குகிறேன்.',
+      '34 ஆண்டுகால தொழில்முறை புகைப்படம் மற்றும் ஒளிப்பதிவு அனுபவத்துடன், உங்கள் கதையை தனித்துவமாக்கும் உண்மையான உணர்வுகளையும் நெருக்கமான தருணங்களையும் பதிவு செய்வதில் நிபுணத்துவம் பெற்றுள்ளேன். தொழில்நுட்பத் திறமையையும் கலை நோக்கையும் இணைத்து காலத்தை வென்ற படங்களையும் சினிமா போன்ற காட்சிகளையும் உருவாக்குகிறேன்.',
     para2:
       'சிறு உருவப்படங்கள் முதல் பெரிய கொண்டாட்டங்கள் வரை, முழு திருமண படங்கள் முதல் சமூக ஊடகக் காட்சிகள் வரை, ஒவ்வொரு தருணமும் கவனத்துடனும் படைப்பாற்றலுடனும் நுணுக்கமான பார்வையுடனும் பாதுகாக்கப்பட வேண்டியது. தலைமுறைகள் தாண்டி நினைவில் நிற்கும் காட்சிகளை உருவாக்க உதவுகிறேன்.',
     leadPhotographer: 'முதன்மை புகைப்படக் கலைஞர்',
